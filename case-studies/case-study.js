@@ -412,14 +412,10 @@ const INVESTMENT_COPY = {
       ['02', 'New Analysis', 'Guided input, automatic calculations and early warnings.', 'New Analysis screen displayed inside an iPhone mockup'],
       ['03', 'Overview', 'Potential, benchmark, opportunities and checks in one hierarchy.', 'Overview screen displayed inside an iPhone mockup']
     ],
-    progressKicker: 'Screens in progress', progressHeading: 'Two screens will complete the experience.',
-    progressLead: 'These placeholders can be replaced without changing the case-study structure.',
-    placeholder: 'Screen placeholder', marketAdd: 'Add final Market screen', marketMeta: 'Benchmark · trend · comparables', marketText: 'Detailed evidence behind the preliminary assessment.',
-    aiAdd: 'Add final AI Assistant screen', aiMeta: 'Contextual questions · sources · reliability', aiText: 'A contextual support layer for deeper investigation.',
     outputKicker: 'Project outcome', outputHeading: 'A focused foundation for faster screening.',
     outputLead: 'The concept covers the essential path from entering an opportunity to understanding its preliminary potential.',
     output: [
-      ['3', 'completed core screens', 'Home, New Analysis and Overview establish the central journey.'],
+      ['3', 'core screens', 'Home, New Analysis and Overview establish the central journey.'],
       ['1', 'decision hub', 'Overview brings benchmarks, positive signals and checks into one hierarchy.'],
       ['2', 'next-stage screens', 'Market and AI Assistant are planned for the next iteration.']
     ],
@@ -462,14 +458,10 @@ const INVESTMENT_COPY = {
       ['02', 'Nuova Analisi', 'Input guidato, calcoli automatici e avvisi iniziali.', 'Schermata Nuova Analisi in un mockup iPhone'],
       ['03', 'Panoramica', 'Potenziale, benchmark, opportunità e verifiche in un’unica gerarchia.', 'Schermata Panoramica in un mockup iPhone']
     ],
-    progressKicker: 'Schermate in lavorazione', progressHeading: 'Due schermate completeranno l’esperienza.',
-    progressLead: 'I placeholder potranno essere sostituiti senza modificare la struttura del case study.',
-    placeholder: 'Placeholder schermata', marketAdd: 'Inserire la schermata Mercato finale', marketMeta: 'Benchmark · trend · comparables', marketText: 'Le evidenze di dettaglio dietro la valutazione preliminare.',
-    aiAdd: 'Inserire la schermata AI Assistant finale', aiMeta: 'Domande contestuali · fonti · affidabilità', aiText: 'Un layer contestuale per approfondire l’analisi.',
     outputKicker: 'Risultato', outputHeading: 'Una base chiara per uno screening più rapido.',
     outputLead: 'Il concept copre il percorso essenziale dall’inserimento dell’opportunità alla comprensione del suo potenziale preliminare.',
     output: [
-      ['3', 'schermate core complete', 'Home, Nuova Analisi e Panoramica costruiscono il percorso principale.'],
+      ['3', 'schermate core', 'Home, Nuova Analisi e Panoramica costruiscono il percorso principale.'],
       ['1', 'hub decisionale', 'La Panoramica riunisce benchmark, segnali positivi e verifiche.'],
       ['2', 'schermate successive', 'Mercato e AI Assistant sono previste per la prossima iterazione.']
     ],
@@ -571,28 +563,6 @@ if (slug === 'investment-screening-assistant') {
           </figure>
           <div class="isa-screen-grid" aria-label="${copy.screensLabel}">
             ${copy.screens.map(([number, title, text, alt], index) => `<figure><div class="isa-screen-frame"><img class="isa-screen" src="${phoneAssets[index]}" alt="${alt}" width="941" height="1672" loading="lazy" decoding="async"></div><figcaption><span>${number}</span><strong>${title}</strong><p>${text}</p></figcaption></figure>`).join('')}
-          </div>
-        </div>
-      </section>
-
-      <section class="isa-section isa-section--next">
-        <div class="isa-shell">
-          <p class="isa-kicker">${copy.progressKicker}</p>
-          <div class="isa-heading-row">
-            <h2>${copy.progressHeading}</h2>
-            <p>${copy.progressLead}</p>
-          </div>
-          <div class="isa-placeholder-grid">
-            <article class="isa-screen-placeholder">
-              <div><span>${copy.placeholder}</span><strong>${copy.marketAdd}</strong><small>${copy.marketMeta}</small></div>
-              <h3>Market</h3>
-              <p>${copy.marketText}</p>
-            </article>
-            <article class="isa-screen-placeholder">
-              <div><span>${copy.placeholder}</span><strong>${copy.aiAdd}</strong><small>${copy.aiMeta}</small></div>
-              <h3>AI Assistant</h3>
-              <p>${copy.aiText}</p>
-            </article>
           </div>
         </div>
       </section>
