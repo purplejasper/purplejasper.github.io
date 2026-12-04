@@ -45,7 +45,7 @@
   z-index: 1;
   color: #0b0711;
   font-family: Manrope, Inter, ui-sans-serif, system-ui, sans-serif;
-  font-size: 7px;
+  font-size: var(--type-step);
   font-weight: 800;
   letter-spacing: .07em;
   line-height: 1;

@@ -457,7 +457,18 @@
     document.querySelectorAll('meta[property="og:title"], meta[name="twitter:title"]').forEach((meta) => meta.content = content.seo.title);
 
     const navigation = document.querySelectorAll('header nav a');
-    texts(navigation, [content.navigation.logo, content.navigation.work, content.navigation.about, content.navigation.contact]);
+    const [brand, ...navLinks] = navigation;
+    texts(navLinks, [content.navigation.work, content.navigation.about, content.navigation.contact]);
+    if (brand && !brand.querySelector('.nav-brand__short')) {
+      const full = document.createElement('span');
+      full.className = 'nav-brand__full';
+      full.textContent = content.navigation.logo;
+      const short = document.createElement('span');
+      short.className = 'nav-brand__short';
+      short.textContent = content.navigation.logo.split(' ')[0];
+      brand.setAttribute('aria-label', content.navigation.logo);
+      brand.replaceChildren(full, short);
+    }
 
     texts(document.querySelectorAll('#top > span'), content.hero.words);
 
@@ -466,15 +477,7 @@
       text(introduction.querySelector('[data-intro="eyebrow"]'), content.introduction.eyebrow);
       text(introduction.querySelector('[data-intro="title-lead"]'), content.introduction.displayTitleLead);
       text(introduction.querySelector('[data-intro="title-accent"]'), content.introduction.displayTitleAccent);
-      const closing = introduction.querySelector('[data-intro="title-close"]');
-      if (closing) {
-        const closingWords = String(content.introduction.displayTitleClose || '').trim().split(/\s+/);
-        const closingAccent = closingWords.pop() || '';
-        const closingLead = closingWords.join(' ');
-        const strong = document.createElement('strong');
-        strong.textContent = closingAccent;
-        closing.replaceChildren(document.createTextNode(closingLead ? `${closingLead} ` : ''), strong);
-      }
+      text(introduction.querySelector('[data-intro="title-close"]'), content.introduction.displayTitleClose);
       const title = introduction.querySelector('h1');
       if (title) {
         title.setAttribute('aria-label', [

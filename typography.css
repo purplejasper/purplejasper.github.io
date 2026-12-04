@@ -1,0 +1,32 @@
+/* One step equals 8px at the default browser text size. */
+:root {
+  --type-step: .5rem;
+  --type-body: 1rem;
+  --type-subheading: 1.5rem;
+  --type-heading: 2rem;
+  --font-reading: Manrope, system-ui, sans-serif;
+  --font-heading: 'Bricolage Grotesque', var(--font-reading);
+  --text-secondary: #d3c8dc;
+}
+
+body {
+  font-family: var(--font-reading);
+  font-size: var(--type-body);
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+button, input, select, textarea { font: inherit; }
+small, sup, sub { font-size: inherit; }
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+}
+
+h3, h4, h5, h6 {
+  font-weight: 600;
+  letter-spacing: -.015em;
+}

@@ -1,5 +1,5 @@
 (() => {
-  const styleVersion = '109';
+  const styleVersion = '112';
   const polishStyles = [...document.querySelectorAll('link[href^="/site-polish.css"]')];
   const currentStyles = polishStyles.shift() || document.createElement('link');
   polishStyles.forEach((stylesheet) => stylesheet.remove());
@@ -107,9 +107,6 @@
     if (!hero) return false;
     const intro = window.PORTFOLIO_CONTENT?.introduction || {};
     const closingTitle = String(intro.displayTitleClose || 'Built with character.').trim();
-    const closingWords = closingTitle.split(/\s+/);
-    const closingAccent = closingWords.pop() || 'character.';
-    const closingLead = closingWords.join(' ');
     hero.classList.add('hero-merged');
 
     if (!hero.querySelector('.hero-intro-copy')) {
@@ -118,9 +115,8 @@
       copy.innerHTML = `
         <p class="hero-intro-copy__eyebrow" data-intro="eyebrow">${escapeHTML(intro.eyebrow || 'Marica Mariniello — UX/UI Designer & Visual Design Specialist')}</p>
         <h1 aria-label="${escapeHTML(`${intro.displayTitleLead || 'Design with'} ${intro.displayTitleAccent || 'clarity.'} ${closingTitle}`)}">
-          <span data-intro="title-lead">${escapeHTML(intro.displayTitleLead || 'Design with')}</span>
-          <em data-intro="title-accent">${escapeHTML(intro.displayTitleAccent || 'clarity.')}</em>
-          <span data-intro="title-close">${escapeHTML(closingLead)} <strong>${escapeHTML(closingAccent)}</strong></span>
+          <span data-intro="title-lead">${escapeHTML(intro.displayTitleLead || 'Design with')}</span> <span data-intro="title-accent">${escapeHTML(intro.displayTitleAccent || 'clarity.')}</span>
+          <span data-intro="title-close">${escapeHTML(closingTitle)}</span>
         </h1>
         <p class="hero-intro-copy__description" data-intro="description">${escapeHTML(intro.description || '')}</p>`;
       hero.append(copy);
