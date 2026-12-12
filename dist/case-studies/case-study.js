@@ -394,7 +394,7 @@ const INVESTMENT_COPY = {
       ['03', 'Design', 'Build the hierarchy', 'I made Overview the hub for signals, benchmarks and checks, with progressive levels of detail.'],
       ['04', 'Refine', 'Reprioritise the product', 'Feedback from two professionals brought permitted uses, constraints and sources forward.']
     ],
-    decisionsHeading: 'Insights translated into product decisions.', insight: 'Insight', response: 'Design response',
+    decisionsHeading: 'Three design choices to guide assessment while preserving professional judgement.', insight: 'Insight', response: 'Design response',
     decisions: [
       ['Fragmented information makes it harder to see the full picture.', 'A centralised Overview for comparing indicators and checks.'],
       ['Economic value alone does not determine feasibility.', 'Bring market, local area and urban planning into the same assessment.'],
@@ -441,7 +441,7 @@ const INVESTMENT_COPY = {
       ['03', 'Progettare', 'Costruire la gerarchia', 'Ho reso la Panoramica l’hub per segnali, benchmark e verifiche, con livelli di dettaglio progressivi.'],
       ['04', 'Raffinare', 'Rivedere le priorità', 'Il feedback di due professionisti ha portato in primo piano destinazioni, vincoli e fonti.']
     ],
-    decisionsHeading: 'Insight tradotti in decisioni di prodotto.', insight: 'Insight', response: 'Scelta progettuale',
+    decisionsHeading: 'Tre scelte per orientare la valutazione senza sostituire il giudizio professionale.', insight: 'Insight', response: 'Scelta progettuale',
     decisions: [
       ['La frammentazione delle informazioni ostacola una lettura d’insieme.', 'Una Panoramica centralizzata per confrontare indicatori e verifiche.'],
       ['Il valore economico non esaurisce le condizioni di fattibilità.', 'Integrare mercato, territorio e urbanistica nella stessa valutazione.'],
