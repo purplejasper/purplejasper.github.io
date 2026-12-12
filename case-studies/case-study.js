@@ -350,7 +350,7 @@ document.querySelector('#case-study').innerHTML = `
     <p class="case-section__eyebrow">${ui.projectFocus}</p>
     <h2>${study.challenge}</h2>
     <p class="case-section__lead">${study.challengeText}</p>
-    <div class="case-grid">${study.steps.map(([number, title, body]) => `
+    <div class="case-grid case-process-grid">${study.steps.map(([number, title, body]) => `
       <article class="case-card"><span class="case-card__number">${String(number).padStart(2, '0')}</span><h3>${title}</h3><p>${body}</p></article>
     `).join('')}</div>
   </section>
@@ -366,8 +366,8 @@ document.querySelector('#case-study').innerHTML = `
   <section class="case-section case-section--ink">
     <p class="case-section__eyebrow">${ui.output}</p>
     <h2>${ui.delivered}</h2>
-    <div class="case-results">${study.results.map(([value, label]) => `<div class="case-result"><strong>${value}</strong><span>${label}</span></div>`).join('')}</div>
     <p class="case-section__lead">${study.note}</p>
+    <div class="case-results">${study.results.map(([value, label]) => `<div class="case-result"><strong>${value}</strong><span>${label}</span></div>`).join('')}</div>
   </section>
   <a class="case-next" href="/case-studies/${study.next}/">
     <span><small>${ui.nextCaseStudy}</small><strong>${study.nextTitle}</strong></span><span class="case-next__arrow" aria-hidden="true">→</span>
@@ -378,27 +378,27 @@ document.querySelector('#case-study').innerHTML = `
 const INVESTMENT_COPY = {
   en: {
     eyebrow: '02 — Independent Product Concept · PropTech',
-    intro: 'A mobile decision-support tool for Italian Real Estate professionals.',
-    lead: 'Designed to turn fragmented market, territorial and urban-planning data into a clearer preliminary screening experience.',
-    metadata: ['Personal Project', 'Product Design', 'UX/UI', 'Mobile'],
+    intro: 'Complex real estate data in a single assessment workflow.',
+    lead: 'A mobile concept that helps real estate professionals assess investments at an early stage by bringing together market, local area and urban planning data.',
+    metadata: ['AI UX', 'Product Design', 'UX/UI Design', 'Data Visualization'],
     coverAlt: 'Investment Screening Assistant across the Home, New Analysis and Overview screens',
-    challengeKicker: 'The challenge', challengeHeading: 'From fragmented data<br>to a clearer decision.',
-    challengeLead: 'Early-stage screening requires professionals to compare market data, property information and urban-planning constraints across multiple sources.',
+    challengeKicker: 'The challenge', challengeHeading: 'Fragmented data makes investment decisions harder.',
+    challengeLead: 'A preliminary property assessment requires comparing economic, local area and urban planning data from several sources, making it difficult to build a complete picture.',
     questionLabel: 'Core question', question: '“Does this opportunity deserve a deeper feasibility analysis?”',
     sourcesLabel: 'Information considered in the screening', sources: ['Market', 'Comparables', 'Area', 'Planning', 'Constraints'],
     processKicker: 'UX process', processHeading: 'From research to product direction.',
     processLead: 'Domain Research · Competitor Analysis · Professional Feedback',
     processSteps: [
-      ['01', 'Explore', 'Map the domain', 'I reviewed screening workflows, PropTech products and territorial platforms.'],
-      ['02', 'Frame', 'Define decision needs', 'I separated available evidence from assumptions that still require professional verification.'],
-      ['03', 'Design', 'Build the hierarchy', 'I made Overview the hub for signals, benchmarks and checks, with progressive levels of detail.'],
-      ['04', 'Refine', 'Reprioritise the product', 'Feedback from two professionals brought permitted uses, constraints and sources forward.']
+      ['01', 'Explore', 'Map the domain', 'I analysed screening workflows, PropTech products and local area data platforms to identify the information needed for a preliminary assessment.'],
+      ['02', 'Frame', 'Define decision needs', 'I separated the available data from the points that still needed verification to distinguish initial screening from a definitive assessment.'],
+      ['03', 'Design', 'Build the hierarchy', 'I designed the Overview as the main reference for indicators, benchmarks and checks, with more detail available as needed.'],
+      ['04', 'Refine', 'Reassess the feasibility criteria', 'Input from two professionals led me to prioritise permitted uses, planning constraints and data sources.']
     ],
     decisionsHeading: 'Three design choices to guide assessment while preserving professional judgement.', insight: 'Insight', response: 'Design response',
     decisions: [
       ['Fragmented information makes it harder to see the full picture.', 'A centralised Overview for comparing indicators and checks.'],
       ['Economic value alone does not determine feasibility.', 'Bring market, local area and urban planning into the same assessment.'],
-      ['Assessment requires interpretation and professional judgement.', 'Contextual AI helps users explore the details while keeping decisions in their hands.']
+      ['Assessment requires interpretation and professional judgement.', 'Contextual AI supports deeper investigation and leaves the decision with the professional.']
     ],
     iterationKicker: 'Iteration', iterationHeading: 'Feedback changed the priorities.',
     beforeLabel: 'Before', before: 'Score + Market + AI', feedbackLabel: 'Feedback', feedback: 'Permitted uses · constraints · current plan', afterLabel: 'After', after: 'Market + Area + Planning + sources',
@@ -406,7 +406,7 @@ const INVESTMENT_COPY = {
     architectureLead: 'I organised the flow around a summary that prioritises key screening data and reveals detail progressively to manage complexity on mobile.',
     flowLabel: 'Home, New Analysis, Overview and Market or AI detail', flow: ['Home', 'New Analysis', 'Overview', 'Market / AI'],
     homeAlt: 'Investment Screening Assistant Home screen displayed on a smartphone in a workspace', homeLabel: 'Home screen',
-    homeHeading: 'Prioritising professionals’ core tasks.', homeText: 'I organised Home around two core tasks: starting a new assessment and returning to an existing one.',
+    homeHeading: 'Prioritising professionals’ core tasks.', homeText: 'I organised the Home screen around the main tasks of starting a new assessment and returning to an existing one.',
     screensLabel: 'Completed interface screens', screens: [
       ['01', 'Home', 'Start a screening or resume a previous opportunity.', 'Home screen displayed inside an iPhone mockup'],
       ['02', 'New Analysis', 'Guided input, automatic calculations and early warnings.', 'New Analysis screen displayed inside an iPhone mockup'],
@@ -415,7 +415,7 @@ const INVESTMENT_COPY = {
     outputKicker: 'Project outcome', outputHeading: 'A structured screening workflow to validate in the field.',
     outputLead: 'The concept defines the main flow from entering a real estate opportunity to making a preliminary assessment of its potential.',
     output: [
-      ['3', 'core screens', 'Home, New Analysis and Overview establish the central journey.'],
+      ['7', 'screens designed', 'Home, New Analysis and Overview establish the central journey.'],
       ['1', 'decision hub', 'Overview brings benchmarks, positive signals and checks into one hierarchy.'],
       ['2', 'next-stage screens', 'Market and AI Assistant are planned for the next iteration.']
     ],
@@ -425,21 +425,21 @@ const INVESTMENT_COPY = {
   },
   it: {
     eyebrow: '02 — Concept di prodotto indipendente · PropTech',
-    intro: 'Un decision-support tool mobile per i professionisti del Real Estate italiano.',
-    lead: 'Progettato per trasformare dati frammentati di mercato, territorio e urbanistica in uno screening preliminare più chiaro.',
-    metadata: ['Progetto personale', 'Product Design', 'UX/UI', 'Mobile'],
+    intro: 'Dati immobiliari complessi, un unico percorso di valutazione.',
+    lead: 'Un concept mobile a supporto dei professionisti del Real Estate nella valutazione preliminare degli investimenti, integrando mercato, territorio e urbanistica.',
+    metadata: ['AI UX', 'Product Design', 'UX/UI Design', 'Data Visualization'],
     coverAlt: 'Investment Screening Assistant nelle schermate Home, Nuova Analisi e Panoramica',
-    challengeKicker: 'La sfida', challengeHeading: 'Da dati frammentati<br>a una decisione più chiara.',
-    challengeLead: 'Uno screening iniziale richiede di confrontare mercato, caratteristiche dell’immobile e vincoli urbanistici distribuiti tra fonti differenti.',
+    challengeKicker: 'La sfida', challengeHeading: 'La frammentazione dei dati complica le decisioni di investimento.',
+    challengeLead: 'La valutazione preliminare di un immobile richiede il confronto tra dati economici, territoriali e urbanistici distribuiti tra più fonti, rendendo complessa la costruzione di un quadro informativo unitario.',
     questionLabel: 'Domanda centrale', question: '“Questa opportunità merita un’analisi di fattibilità più approfondita?”',
-    sourcesLabel: 'Informazioni considerate nello screening', sources: ['Mercato', 'Comparables', 'Area', 'Urbanistica', 'Vincoli'],
+    sourcesLabel: 'Informazioni considerate nello screening', sources: ['Mercato', 'COMPARABILI', 'Area', 'Urbanistica', 'Vincoli'],
     processKicker: 'Processo UX', processHeading: 'Dalla ricerca alla direzione di prodotto.',
     processLead: 'Domain Research · Competitor Analysis · Feedback professionale',
     processSteps: [
-      ['01', 'Esplorare', 'Mappare il dominio', 'Ho analizzato workflow di screening, prodotti PropTech e piattaforme territoriali.'],
-      ['02', 'Definire', 'Chiarire i bisogni decisionali', 'Ho separato le evidenze disponibili dagli aspetti che richiedono una verifica professionale.'],
-      ['03', 'Progettare', 'Costruire la gerarchia', 'Ho reso la Panoramica l’hub per segnali, benchmark e verifiche, con livelli di dettaglio progressivi.'],
-      ['04', 'Raffinare', 'Rivedere le priorità', 'Il feedback di due professionisti ha portato in primo piano destinazioni, vincoli e fonti.']
+      ['01', 'Esplorare', 'Mappare il dominio', 'Ho analizzato processi di screening, prodotti PropTech e piattaforme territoriali per individuare le informazioni rilevanti nella valutazione preliminare.'],
+      ['02', 'Definire', 'Chiarire i bisogni decisionali', 'Ho separato i dati disponibili dagli aspetti da verificare, evitando di equiparare uno screening iniziale a una valutazione definitiva.'],
+      ['03', 'Progettare', 'Costruire la gerarchia', 'Ho strutturato la Panoramica come punto di riferimento per indicatori, benchmark e verifiche, prevedendo approfondimenti progressivi.'],
+      ['04', 'Raffinare', 'Rivalutare i criteri di fattibilità', 'Il confronto con due professionisti ha orientato la gerarchia verso destinazioni d’uso, vincoli urbanistici e fonti informative.']
     ],
     decisionsHeading: 'Tre scelte per orientare la valutazione senza sostituire il giudizio professionale.', insight: 'Insight', response: 'Scelta progettuale',
     decisions: [
@@ -462,7 +462,7 @@ const INVESTMENT_COPY = {
     outputKicker: 'Risultato', outputHeading: 'Un percorso di screening strutturato, da validare sul campo.',
     outputLead: 'Il concept definisce il percorso principale dall’inserimento dell’opportunità immobiliare alla valutazione preliminare del suo potenziale.',
     output: [
-      ['3', 'schermate core', 'Home, Nuova Analisi e Panoramica costruiscono il percorso principale.'],
+      ['7', 'schermate progettate', 'Home, Nuova Analisi e Panoramica costruiscono il percorso principale.'],
       ['1', 'hub decisionale', 'La Panoramica riunisce benchmark, segnali positivi e verifiche.'],
       ['2', 'schermate successive', 'Mercato e AI Assistant sono previste per la prossima iterazione.']
     ],
@@ -521,11 +521,11 @@ if (slug === 'investment-screening-assistant') {
       <section class="isa-section isa-section--direction">
         <div class="isa-shell">
           <p class="isa-kicker">${copy.processKicker}</p>
-          <div class="isa-heading-row">
+          <div class="isa-section-heading">
             <h2>${copy.processHeading}</h2>
             <p>${copy.processLead}</p>
           </div>
-          <div class="isa-process-grid">
+          <div class="isa-process-grid case-process-grid">
             ${copy.processSteps.map(([number, eyebrow, title, body]) => `<article><span>${number}</span><small>${eyebrow}</small><h3>${title}</h3><p>${body}</p></article>`).join('')}
           </div>
           <h3 class="isa-decision-heading">${copy.decisionsHeading}</h3>
@@ -546,7 +546,7 @@ if (slug === 'investment-screening-assistant') {
       <section class="isa-section isa-section--experience">
         <div class="isa-shell">
           <p class="isa-kicker">${copy.architectureKicker}</p>
-          <div class="isa-heading-row">
+          <div class="isa-section-heading">
             <h2>${copy.architectureHeading}</h2>
             <p>${copy.architectureLead}</p>
           </div>
@@ -572,7 +572,7 @@ if (slug === 'investment-screening-assistant') {
       <section class="isa-section isa-section--output">
         <div class="isa-shell">
           <p class="isa-kicker">${copy.outputKicker}</p>
-          <div class="isa-heading-row">
+          <div class="isa-section-heading">
             <h2>${copy.outputHeading}</h2>
             <p>${copy.outputLead}</p>
           </div>
@@ -733,7 +733,7 @@ if (slug === 'arkipiu') {
             <article><h2>${copy.contributionTitle}</h2><p>${copy.contributionText}</p></article>
           </div>
           <h2 class="cwr-section-title">${copy.choicesTitle}</h2>
-          <div class="cwr-choice-grid">
+          <div class="cwr-choice-grid case-process-grid">
             ${copy.choices.map(([number, title, body]) => `<article><span>${number}</span><h3>${title}</h3><p>${body}</p></article>`).join('')}
           </div>
         </div>
