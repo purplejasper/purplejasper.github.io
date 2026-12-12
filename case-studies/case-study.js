@@ -396,31 +396,32 @@ const INVESTMENT_COPY = {
     ],
     decisionsHeading: 'Insights translated into product decisions.', insight: 'Insight', response: 'Design response',
     decisions: [
-      ['Information lives across different sources.', 'A centralised Overview'],
-      ['Market data alone is not enough.', 'Market + Area + Planning'],
-      ['AI is most useful for deeper questions.', 'A support layer, not the product']
+      ['Fragmented information makes it harder to see the full picture.', 'A centralised Overview for comparing indicators and checks.'],
+      ['Economic value alone does not determine feasibility.', 'Bring market, local area and urban planning into the same assessment.'],
+      ['Assessment requires interpretation and professional judgement.', 'Contextual AI helps users explore the details while keeping decisions in their hands.']
     ],
     iterationKicker: 'Iteration', iterationHeading: 'Feedback changed the priorities.',
     beforeLabel: 'Before', before: 'Score + Market + AI', feedbackLabel: 'Feedback', feedback: 'Permitted uses · constraints · current plan', afterLabel: 'After', after: 'Market + Area + Planning + sources',
-    architectureKicker: 'Information architecture', architectureHeading: 'Overview is the decision hub.',
-    architectureLead: 'Home and New Analysis lead to one central summary. Market and AI add detail without fragmenting the journey.',
+    architectureKicker: 'Information architecture', architectureHeading: 'One central Overview, with multiple levels of detail.',
+    architectureLead: 'I organised the flow around a summary that prioritises key screening data and reveals detail progressively to manage complexity on mobile.',
     flowLabel: 'Home, New Analysis, Overview and Market or AI detail', flow: ['Home', 'New Analysis', 'Overview', 'Market / AI'],
     homeAlt: 'Investment Screening Assistant Home screen displayed on a smartphone in a workspace', homeLabel: 'Home screen',
-    homeHeading: 'Start quickly. Pick up where you left off.', homeText: 'The primary action stays prominent while active and recent screenings remain easy to scan.',
+    homeHeading: 'Prioritising professionals’ core tasks.', homeText: 'I organised Home around two core tasks: starting a new assessment and returning to an existing one.',
     screensLabel: 'Completed interface screens', screens: [
       ['01', 'Home', 'Start a screening or resume a previous opportunity.', 'Home screen displayed inside an iPhone mockup'],
       ['02', 'New Analysis', 'Guided input, automatic calculations and early warnings.', 'New Analysis screen displayed inside an iPhone mockup'],
       ['03', 'Overview', 'Potential, benchmark, opportunities and checks in one hierarchy.', 'Overview screen displayed inside an iPhone mockup']
     ],
-    outputKicker: 'Project outcome', outputHeading: 'A focused foundation for faster screening.',
-    outputLead: 'The concept covers the essential path from entering an opportunity to understanding its preliminary potential.',
+    outputKicker: 'Project outcome', outputHeading: 'A structured screening workflow to validate in the field.',
+    outputLead: 'The concept defines the main flow from entering a real estate opportunity to making a preliminary assessment of its potential.',
     output: [
       ['3', 'core screens', 'Home, New Analysis and Overview establish the central journey.'],
       ['1', 'decision hub', 'Overview brings benchmarks, positive signals and checks into one hierarchy.'],
       ['2', 'next-stage screens', 'Market and AI Assistant are planned for the next iteration.']
     ],
-    outputNote: 'High-fidelity concept shaped through domain research, competitor analysis and qualitative feedback from two Real Estate professionals.',
-    closing: 'Clearer screening. Better-informed next steps.'
+    outputNote: 'I developed the concept through domain research, competitor analysis and qualitative feedback from two real estate professionals.',
+    validationLabel: 'Next phase of validation',
+    closing: 'Making complex information easier to assess while preserving professional judgement.'
   },
   it: {
     eyebrow: '02 — Concept di prodotto indipendente · PropTech',
@@ -442,31 +443,32 @@ const INVESTMENT_COPY = {
     ],
     decisionsHeading: 'Insight tradotti in decisioni di prodotto.', insight: 'Insight', response: 'Scelta progettuale',
     decisions: [
-      ['Le informazioni vivono in fonti diverse.', 'Panoramica centralizzata'],
-      ['I soli dati di mercato non bastano.', 'Mercato + Area + Urbanistica'],
-      ['L’AI è utile soprattutto per approfondire.', 'Layer di supporto, non prodotto principale']
+      ['La frammentazione delle informazioni ostacola una lettura d’insieme.', 'Una Panoramica centralizzata per confrontare indicatori e verifiche.'],
+      ['Il valore economico non esaurisce le condizioni di fattibilità.', 'Integrare mercato, territorio e urbanistica nella stessa valutazione.'],
+      ['La valutazione richiede interpretazione e giudizio professionale.', 'AI contestuale per approfondire, non per sostituire la decisione.']
     ],
     iterationKicker: 'Iterazione', iterationHeading: 'Il feedback ha cambiato le priorità.',
     beforeLabel: 'Prima', before: 'Score + Mercato + AI', feedbackLabel: 'Feedback', feedback: 'Destinazioni · vincoli · piano vigente', afterLabel: 'Dopo', after: 'Mercato + Area + Urbanistica + fonti',
-    architectureKicker: 'Architettura dell’informazione', architectureHeading: 'La Panoramica è l’hub decisionale.',
-    architectureLead: 'Home e Nuova Analisi portano a una sintesi centrale. Mercato e AI aggiungono dettaglio senza frammentare il percorso.',
+    architectureKicker: 'Architettura dell’informazione', architectureHeading: 'Una Panoramica centrale, più livelli di approfondimento.',
+    architectureLead: 'Ho organizzato il percorso attorno a una sintesi informativa, privilegiando i dati essenziali per lo screening e prevedendo approfondimenti progressivi per gestire la complessità su mobile.',
     flowLabel: 'Home, Nuova Analisi, Panoramica e approfondimenti Mercato o AI', flow: ['Home', 'Nuova Analisi', 'Panoramica', 'Mercato / AI'],
     homeAlt: 'Home dell’app mostrata su smartphone in un ambiente di lavoro', homeLabel: 'Schermata Home',
-    homeHeading: 'Iniziare subito. Riprendere senza attrito.', homeText: 'L’azione principale resta evidente, mentre analisi attive e recenti sono facili da scansionare.',
+    homeHeading: 'Priorità alle attività principali di professionisti.', homeText: 'Ho privilegiato l’avvio di una nuova valutazione e il recupero delle analisi esistenti, organizzando la Home attorno alle attività principali anziché alla totalità delle funzionalità.',
     screensLabel: 'Schermate complete', screens: [
       ['01', 'Home', 'Avvia uno screening o riprendi un’opportunità precedente.', 'Schermata Home in un mockup iPhone'],
       ['02', 'Nuova Analisi', 'Input guidato, calcoli automatici e avvisi iniziali.', 'Schermata Nuova Analisi in un mockup iPhone'],
       ['03', 'Panoramica', 'Potenziale, benchmark, opportunità e verifiche in un’unica gerarchia.', 'Schermata Panoramica in un mockup iPhone']
     ],
-    outputKicker: 'Risultato', outputHeading: 'Una base chiara per uno screening più rapido.',
-    outputLead: 'Il concept copre il percorso essenziale dall’inserimento dell’opportunità alla comprensione del suo potenziale preliminare.',
+    outputKicker: 'Risultato', outputHeading: 'Un percorso di screening strutturato, da validare sul campo.',
+    outputLead: 'Il concept definisce il percorso principale dall’inserimento dell’opportunità immobiliare alla valutazione preliminare del suo potenziale.',
     output: [
       ['3', 'schermate core', 'Home, Nuova Analisi e Panoramica costruiscono il percorso principale.'],
       ['1', 'hub decisionale', 'La Panoramica riunisce benchmark, segnali positivi e verifiche.'],
       ['2', 'schermate successive', 'Mercato e AI Assistant sono previste per la prossima iterazione.']
     ],
-    outputNote: 'Concept ad alta fedeltà definito attraverso ricerca di dominio, analisi dei competitor e feedback qualitativo di due professionisti del Real Estate.',
-    closing: 'Screening più chiari. Prossimi passi più consapevoli.'
+    outputNote: 'Il concept è stato sviluppato attraverso ricerca di dominio, analisi dei competitor e feedback qualitativi di due professionisti del Real Estate.',
+    validationLabel: 'Prossima fase di validazione',
+    closing: 'Semplificare la complessità, senza sostituire il giudizio professionale.'
   }
 };
 
@@ -575,7 +577,7 @@ if (slug === 'investment-screening-assistant') {
             <p>${copy.outputLead}</p>
           </div>
           <div class="isa-output-grid">${copy.output.map(([value, label, text]) => `<article><strong>${value}</strong><span>${label}</span><p>${text}</p></article>`).join('')}</div>
-          <p class="isa-output-note">${copy.outputNote}</p>
+          <p class="isa-output-note">${copy.outputNote}<br><strong>${copy.validationLabel}</strong></p>
         </div>
       </section>
 
