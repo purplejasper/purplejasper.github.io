@@ -199,7 +199,7 @@ header nav > a[href='#contact']:focus-visible {
   border-radius: 999px;
   color: rgb(247 243 250 / .62);
   background: transparent;
-  font: 600 var(--type-body)/1 var(--font-reading);
+  font: 600 .875rem/1 var(--font-reading);
   letter-spacing: 0;
   text-align: center;
   text-indent: 0;
@@ -340,13 +340,12 @@ html.language-changing body {
   font-size: 3rem;
   font-size: round(nearest, clamp(3rem, 5.3vw, 6rem), var(--type-step));
   font-weight: 700;
-  line-height: 1.04;
+  line-height: .96;
   letter-spacing: -.025em;
   text-wrap: balance;
 }
 
 .hero-intro-copy h1 [data-intro='title-close'] { display: block; }
-.hero-intro-copy h1 [data-intro='title-accent'] { color: var(--portfolio-lilac); }
 
 .hero-intro-copy__description {
   max-width: 62ch;
@@ -969,20 +968,6 @@ html.language-changing body {
   pointer-events: none;
 }
 
-#work .rally-project-cover__label {
-  position: absolute;
-  z-index: 2;
-  left: clamp(1.25rem, 3vw, 2.5rem);
-  bottom: clamp(1.25rem, 3vw, 2.5rem);
-  color: #fff;
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
-  font-size: round(nearest, clamp(1.6rem, 3.6vw, 4rem), var(--type-step));
-  font-weight: 700;
-  letter-spacing: -.025em;
-  line-height: .95;
-}
-
 #work .investment-project-cover {
   background:
     radial-gradient(circle at 70% 23%, rgb(255 129 79 / .28), transparent 34%),
@@ -1037,22 +1022,6 @@ html.language-changing body {
   right: 1%;
 }
 
-#work .investment-project-cover__label {
-  position: absolute;
-  z-index: 2;
-  left: clamp(1.25rem, 3vw, 2.5rem);
-  bottom: clamp(1.25rem, 3vw, 2.5rem);
-  max-width: 11ch;
-  color: #171119;
-  text-shadow: 0 1px 12px rgb(255 249 246 / .85);
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
-  font-size: round(nearest, clamp(1.55rem, 3.25vw, 3.55rem), var(--type-step));
-  font-weight: 700;
-  letter-spacing: -.025em;
-  line-height: .92;
-}
-
 #work .arkipiu-project-cover {
   background:
     radial-gradient(circle at 78% 24%, rgb(255 105 0 / .2), transparent 34%),
@@ -1076,21 +1045,6 @@ html.language-changing body {
   object-position: 72% center;
 }
 
-#work .arkipiu-project-cover__label {
-  position: absolute;
-  z-index: 2;
-  left: clamp(1.25rem, 3vw, 2.5rem);
-  bottom: clamp(1.25rem, 3vw, 2.5rem);
-  max-width: 12ch;
-  color: #fff;
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
-  font-size: round(nearest, clamp(1.6rem, 3.6vw, 4rem), var(--type-step));
-  font-weight: 700;
-  letter-spacing: -.025em;
-  line-height: .95;
-}
-
 #work .naili-project-cover {
   cursor: pointer;
   background: #120a18 !important;
@@ -1112,21 +1066,6 @@ html.language-changing body {
   right: auto;
   width: calc(100% + 4px);
   object-position: center 24%;
-}
-
-#work .naili-project-cover__label {
-  position: absolute;
-  z-index: 2;
-  left: clamp(1.25rem, 3vw, 2.5rem);
-  bottom: clamp(1.25rem, 3vw, 2.5rem);
-  max-width: calc(100% - 2.5rem);
-  color: #fff;
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
-  font-size: round(nearest, clamp(1.6rem, 3.6vw, 4rem), var(--type-step));
-  font-weight: 700;
-  letter-spacing: -.025em;
-  line-height: .95;
 }
 
 #work .buildit-project-cover {
@@ -1504,6 +1443,7 @@ section[data-content-section='approach'] h3 { color: #fff !important; }
   -webkit-text-fill-color: #fff;
 }
 
+.hero-intro-copy h1 [data-intro='title-accent'],
 .approach-heading__gradient {
   color: #b465df;
   background: linear-gradient(100deg, #d7b4ff 0%, #9e4ddb 38%, #c45ed7 69%, #7445c5 100%);
@@ -2293,7 +2233,6 @@ footer a:focus-visible { color: #e0b4ee !important; }
   .hero-intro-copy h1 {
     font-size: 2rem;
     font-size: round(nearest, clamp(2rem, 9.5vw, 3.5rem), var(--type-step));
-    line-height: 1.06;
   }
 
   .hero-intro-copy__description {
@@ -2530,3 +2469,5 @@ section[data-content-section='approach'] p:not(:first-child) {
 @media (max-width: 380px) {
   header nav .language-switch { flex-basis: 68px; width: 68px; }
 }
+
+#work, #about, #contact { scroll-margin-top: 5.25rem; }

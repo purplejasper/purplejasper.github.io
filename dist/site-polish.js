@@ -1,5 +1,5 @@
 (() => {
-  const styleVersion = '112';
+  const styleVersion = '116';
   const polishStyles = [...document.querySelectorAll('link[href^="/site-polish.css"]')];
   const currentStyles = polishStyles.shift() || document.createElement('link');
   polishStyles.forEach((stylesheet) => stylesheet.remove());
@@ -218,8 +218,7 @@
     if (visual) {
       visual.classList.add('rally-project-cover');
       visual.innerHTML = `
-        <img src="/assets/rallye-monte-carlo/rallye-night.webp" alt="Arkipiù branded rally car racing at night during the Rallye Monte-Carlo" loading="eager" decoding="async">
-        <strong class="rally-project-cover__label">Rallye Monte-Carlo 2026</strong>`;
+        <img src="/assets/rallye-monte-carlo/rallye-night.webp" alt="Arkipiù branded rally car racing at night during the Rallye Monte-Carlo" loading="eager" decoding="async">`;
     }
 
     copy?.querySelector('.grid-cols-3')?.remove();
@@ -270,8 +269,7 @@
           <img class="investment-cover-phone investment-cover-phone--home" src="/assets/investment-screening/home-phone-mockup.webp" alt="" width="941" height="1672" loading="lazy" decoding="async">
           <img class="investment-cover-phone investment-cover-phone--analysis" src="/assets/investment-screening/new-analysis-phone-mockup.webp" alt="" width="941" height="1672" loading="lazy" decoding="async">
           <img class="investment-cover-phone investment-cover-phone--overview" src="/assets/investment-screening/overview-phone-mockup.webp" alt="" width="941" height="1672" loading="lazy" decoding="async">
-        </div>
-        <strong class="investment-project-cover__label">Investment Screening Assistant</strong>`;
+        </div>`;
     }
 
     copy?.querySelector('.grid-cols-3')?.remove();
@@ -1065,25 +1063,21 @@
         alt: currentLanguage() === 'it'
           ? 'Le schermate Home, Nuova analisi e Panoramica di Investment Screening Assistant in tre mockup smartphone'
           : 'Investment Screening Assistant Home, New Analysis and Overview screens shown across three smartphone mockups',
-        label: 'Investment Screening Assistant',
       },
       {
         className: 'arkipiu-project-cover',
         src: '/assets/arkipiu/contact-page-full.webp',
         alt: 'Arkipiù contact page redesign with lead form and orange visual system',
-        label: 'Corporate Website Redesign'
       },
       {
         className: 'rally-project-cover',
         src: '/assets/rallye-monte-carlo/rallye-night.webp',
         alt: 'Arkipiù branded rally car racing at night during the Rallye Monte-Carlo',
-        label: 'Rallye Monte-Carlo 2026'
       },
       {
         className: 'naili-project-cover',
         src: '/assets/naili-gatto-perry/naili-cover-hd.png',
         alt: 'Cover illustration for Naili & Gatto Perry, created for the Sicuri e Connessi project',
-        label: 'Naili &amp; Gatto Perry'
       },
       {
         className: 'buildit-project-cover',
@@ -1101,7 +1095,6 @@
       visual.classList.remove(...coverClasses, 'brand-project-cover');
       visual.classList.add(cover.className);
       visual.dataset.realArtwork = 'true';
-      const labelClass = `${cover.className}__label`;
       const expectedArtwork = cover.composition
         ? visual.querySelector('.investment-cover-composition')
         : visual.querySelector(`img[src="${cover.src}"]`);
@@ -1116,7 +1109,7 @@
               <img class="investment-cover-phone investment-cover-phone--overview" src="/assets/investment-screening/overview-phone-mockup.webp" alt="" width="941" height="1672" loading="lazy" decoding="async">
             </div>`
           : `<img src="${cover.src}" alt="${cover.alt}" loading="${cover.eager ? 'eager' : 'lazy'}"${cover.eager ? ' fetchpriority="high"' : ''} decoding="async">`;
-        visual.innerHTML = `${visualMarkup}${cover.label ? `<strong class="${labelClass}">${cover.label}</strong>` : ''}`;
+        visual.innerHTML = visualMarkup;
         if (stableHitArea) visual.append(stableHitArea);
         visual.dataset.projectCover = cover.className;
       }

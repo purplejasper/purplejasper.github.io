@@ -129,7 +129,7 @@ a { color: inherit; }
   border-radius: 999px;
   color: var(--text-secondary);
   background: transparent;
-  font: 600 var(--type-body)/1 var(--font-reading);
+  font: 600 .875rem/1 var(--font-reading);
   letter-spacing: 0;
   text-align: center;
   text-indent: 0;

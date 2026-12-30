@@ -79,7 +79,6 @@
     work: {
       title: 'Portfolio',
       description: 'Five projects across product design, UI design, visual systems and editorial illustration.',
-      mockupLabel: 'Mockup coming soon',
       viewCaseStudy: 'View Case Study',
       investmentProject: {
         key: 'investment',
@@ -209,7 +208,7 @@
       title: "Let's create clear digital experiences.",
       highlightedWord: 'experiences.',
       description: "I'm currently interested in opportunities across UI/UX Design, Visual UI Design and Product Design, where I can combine my visual background with interface and experience design.",
-      cta: 'Get in touch'
+      cta: "Let’s talk"
     },
 
     footer: {
@@ -283,7 +282,6 @@
   Object.assign(PORTFOLIO_CONTENT_IT.work, {
     title: 'Portfolio',
     description: 'Cinque progetti tra product design, UI design, sistemi visivi e illustrazione editoriale.',
-    mockupLabel: 'Mockup in arrivo',
     viewCaseStudy: 'Vedi il case study'
   });
   Object.assign(PORTFOLIO_CONTENT_IT.work.investmentProject, {
@@ -356,7 +354,7 @@
     title: "Let's create clear digital experiences.",
     highlightedWord: 'experiences.',
     description: 'Sono interessata a opportunità in UI/UX Design, Visual UI Design e Product Design, dove unire la mia esperienza visiva alla progettazione di interfacce ed esperienze.',
-    cta: 'Get in touch'
+    cta: 'Parliamone'
   });
   Object.assign(PORTFOLIO_CONTENT_IT.footer, {
     backToTop: 'Torna su ↑',
@@ -509,7 +507,6 @@
       if (heading && heading.dataset.typeReveal !== 'true') heading.innerHTML = content.work.title.replace('\n', '<br>');
       const headerParagraph = heading?.parentElement?.querySelector('p');
       text(headerParagraph, content.work.description);
-      work.querySelectorAll('.work-carousel-visual span, article > div:first-child span').forEach((label) => text(label, content.work.mockupLabel));
       const projectsByKey = new Map(content.work.projects.map((project) => [project.key, project]));
       Array.from(work.querySelectorAll('article:not([data-carousel-clone]):not([data-investment-project])'))
         .forEach((article, index) => applyProject(
