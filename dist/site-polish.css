@@ -2446,7 +2446,6 @@ footer a:focus-visible { color: #e0b4ee !important; }
 }
 
 /* Reading text and controls use the same type scale as the project pages. */
-main h2 { letter-spacing: -.025em; }
 #about [data-reveal-copy],
 #work .work-carousel-copy p,
 section[data-content-section='approach'] p:not(:first-child) {

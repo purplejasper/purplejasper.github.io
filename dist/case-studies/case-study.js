@@ -326,7 +326,7 @@ document.body.classList.toggle('case-study--naili', slug === 'naili-gatto-perry'
 document.body.classList.toggle('case-study--arkipiu', slug === 'arkipiu');
 document.body.classList.toggle('case-study--buildit', slug === 'brand-digital-design');
 document.title = `${study.title} — Marica Mariniello`;
-document.querySelector('#case-study').innerHTML = `
+let caseMarkup = `
   <nav id="top" class="case-nav" aria-label="${ui.navigationLabel}">
     <a class="case-nav__brand" href="/">Marica Mariniello</a>
     <div class="case-nav__links">
@@ -480,7 +480,7 @@ if (slug === 'investment-screening-assistant') {
     '/assets/investment-screening/new-analysis-phone-mockup.webp',
     '/assets/investment-screening/overview-phone-mockup.webp'
   ];
-  document.querySelector('#case-study').innerHTML = `
+  caseMarkup = `
     <nav id="top" class="case-nav" aria-label="${ui.navigationLabel}">
       <a class="case-nav__brand" href="/">Marica Mariniello</a>
       <div class="case-nav__links">
@@ -693,7 +693,7 @@ if (slug === 'arkipiu') {
     '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5-8 4.5-8-4.5L12 3Z"></path><path d="m4 12 8 4.5 8-4.5"></path><path d="m4 16.5 8 4.5 8-4.5"></path></svg>'
   ];
   document.title = `${copy.title} — Marica Mariniello`;
-  document.querySelector('#case-study').innerHTML = `
+  caseMarkup = `
     <nav id="top" class="case-nav" aria-label="${ui.navigationLabel}">
       <a class="case-nav__brand" href="/">Marica Mariniello</a>
       <div class="case-nav__links">
@@ -789,4 +789,5 @@ if (slug === 'arkipiu') {
   `;
 }
 
+document.querySelector('#case-study').innerHTML = caseMarkup;
 bindLanguageSwitch();

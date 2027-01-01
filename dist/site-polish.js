@@ -1,5 +1,5 @@
 (() => {
-  const styleVersion = '116';
+  const styleVersion = '117';
   const polishStyles = [...document.querySelectorAll('link[href^="/site-polish.css"]')];
   const currentStyles = polishStyles.shift() || document.createElement('link');
   polishStyles.forEach((stylesheet) => stylesheet.remove());
@@ -1076,7 +1076,7 @@
       },
       {
         className: 'naili-project-cover',
-        src: '/assets/naili-gatto-perry/naili-cover-hd.png',
+        src: '/assets/naili-gatto-perry/naili-cover-hd.webp',
         alt: 'Cover illustration for Naili & Gatto Perry, created for the Sicuri e Connessi project',
       },
       {
@@ -1497,15 +1497,9 @@
       });
       observer.observe(document.body, { childList: true, subtree: true });
 
-      let attempts = 0;
-      const retry = window.setInterval(() => {
-        stabilizePortfolio();
-        attempts += 1;
-        if (attempts >= 48) {
-          window.clearInterval(retry);
-          observer.disconnect();
-        }
-      }, 250);
+      // Allow the scheduled locale updates to settle, then stop monitoring startup.
+      [250, 750, 1500].forEach((delay) => window.setTimeout(stabilizePortfolio, delay));
+      window.setTimeout(() => observer.disconnect(), 1750);
 
       const revealPortfolio = (attempt = 0, stableChecks = 0) => {
         window.requestAnimationFrame(() => window.requestAnimationFrame(() => {
